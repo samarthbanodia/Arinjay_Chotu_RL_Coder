@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Select-Object FullName)",
+      "Bash(Measure-Object)",
+      "PowerShell(gh auth *)",
+      "PowerShell(git config *)"
+    ]
+  }
+}
